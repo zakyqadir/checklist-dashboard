@@ -47,3 +47,5 @@ Publik: `https://control.mataharijakarta.cloud/checklist` (portal proxy `/checkl
 - `process_status` hanya ada di view `sc_audit_report` — wajib ikut di `select`, kalau tidak semua baris
   jatuh ke "Submitted".
 - PostgREST `max-rows` 1000 → wajib pagination `Range` (lihat `sb_get`).
+
+| FEAT-004 | SSO kuki bersama: bootstrap /login + terbit login/cp/sso + sapu logout (mds_sso.py). | Done (18 Des 2026) | e2e 8196 PASS |
